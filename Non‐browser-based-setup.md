@@ -4,11 +4,12 @@ The recommended way to setup a new ESP32 is to use the page here: https://quirky
 
 ### 1) Install MicroPython
 
-Follow the instructions here : https://docs.micropython.org/en/latest/esp32/tutorial/intro.html, but use the firmware from https://github.com/glenn20/micropython-espnow-images/tree/main/20220709_espnow-g20-v1.19.1-espnow-6-g44f65965b instead.
+For ESP32, follow the instructions here : https://docs.micropython.org/en/latest/esp32/tutorial/intro.html
+
+If you are not using an ESP32, look for a suitable micropython firmware here : https://micropython.org/download/
 
 **Note**
-* If you use the default micropython firmware, you will not be able to use ESP-NOW.
-* Version 1.20 hasn't been tested with IoTy and is currently not recommended for use.
+* Version 1.23 is the current recommended version. Later versions will likely work as well, but hasn't been tested.
 
 ### 2) Select a name
 
